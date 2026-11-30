@@ -8,7 +8,7 @@ Sergey Shityakov, Carola Foerster, Huiqun Wu, and Ekaterina V. Skorb
 
 ## Overview
 
-This study compares two structure-based molecular design strategies targeting BRAF V600E: pocket-conditioned molecular generation using PocketXMol, a diffusion-based generative model, and scaffold-directed fragment evolution using the BIOVIA Discovery Studio Ludi algorithm. The crystallographic inhibitor TXV (PDB: [8C7Y](https://www.rcsb.org/structure/8C7Y)) serves as the reference compound.
+This study compares two structure-based molecular design strategies targeting BRAF V600E: pocket-conditioned molecular generation using PocketXMol, a diffusion-based generative model, and scaffold-directed fragment evolution using the Ludi algorithm. The crystallographic inhibitor TXV (PDB: [8C7Y](https://www.rcsb.org/structure/8C7Y)) serves as the reference compound.
 
 The workflow integrates molecular generation, docking, ligand-efficiency assessment, structural alignment, molecular dynamics (MD), and endpoint binding free energy calculations.
 
@@ -88,7 +88,7 @@ git clone https://github.com/virtualscreenlab/PXM_Ludi.git
 cd PXM_Ludi
 ```
 
-Consult the relevant directories and manuscript methods for inputs, parameters and analysis outputs. Reproduction requires access to the corresponding software, including PocketXMol, BIOVIA Discovery Studio (Ludi), Raccoon, AutoDock-GPU, AMBER 22 and the statistical analysis software. Proprietary software and model dependencies may require separate installation or licensing. The Ludi wrapper seed does not guarantee identical internal fragment poses.
+Consult the relevant directories and manuscript methods for inputs, parameters and analysis outputs. Reproduction requires access to the corresponding software, including PocketXMol, De Novo Evolution (Ludi), Raccoon, AutoDock-GPU, AMBER 22 and the statistical analysis software. Proprietary software and model dependencies may require separate installation or licensing. The Ludi wrapper seed does not guarantee identical internal fragment poses.
 
 ## Limitations
 
