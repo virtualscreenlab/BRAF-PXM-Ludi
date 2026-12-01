@@ -54,7 +54,7 @@ flowchart TD
 | Ludi | De Novo Evolution workflow v1.40; PLP1 scoring; two generations; up to three surviving scaffold families; wrapper seed 0 |
 | Docking | AutoDock-GPU; Lamarckian genetic algorithm; up to 30 runs per ligand; population 150; maximum 2,500,000 evaluations and 27,000 generations |
 | Docking grid | 60 × 60 × 60 points; spacing 0.375 Å; center (−6.610, 86.630, 19.590) Å |
-| MD | AMBER 22; FF99SB; GAFF; AM1-BCC; TIP3P water; 310 K; 2 fs timestep |
+| MD | AMBER 22; FF99SB; GAFF; AM1-BCC; TIP3P water; 300 K; 2 fs timestep |
 | Production sampling | Three independent 300 ns replicas per complex; 1.8 μs total |
 | Statistics | GraphPad Prism 10.1.2; two-sided unpaired Student's t-test; Cohen's d |
 
