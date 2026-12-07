@@ -2,9 +2,9 @@
 
 Supporting data and computational workflows for the manuscript:
 
-**Scaffold-Preserving Design of BRAF Inhibitors Using a Diffusion-Based Generative Model and De Novo Evolution: A Case Study**
+**An Evidence-Based Evaluation of Diffusion-Based Generation versus Fragment-Based Evolution for BRAF Inhibitors: A Proof-of-Concept Study**
 
-Sergey Shityakov, Carola Foerster, Huiqun Wu, and Ekaterina V. Skorb
+Sergey Shityakov, Carola Foerster, Huiqun Wu, Ekaterina V. Skorb, Faez Iqbal Khan, and Michael Nosonovsky
 
 ## Overview
 
