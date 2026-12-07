@@ -98,9 +98,9 @@ This is a computational case study based on a single structural template and spe
 
 If you use this repository, please cite the associated manuscript:
 
-> Shityakov, S., Foerster, C., Wu, H., and Skorb, E. V. Scaffold-Preserving Design of BRAF Inhibitors Using a Diffusion-Based Generative Model and De Novo Evolution: A Case Study. Manuscript.
+> Shityakov, S., Foerster, C., Wu, H., Skorb, E. V., Khan, F. I., & Nosonovsky, M. (2026). An evidence-based evaluation of diffusion-based generation versus fragment-based evolution for BRAF inhibitors: A proof-of-concept study [Unpublished manuscript].
 
-Repository: https://github.com/virtualscreenlab/PXM_Ludi
+Repository: https://github.com/virtualscreenlab/BRAF-PXM-Ludi
 
 ## Contact
 
