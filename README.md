@@ -84,8 +84,8 @@ Here, ΔΔG = ΔG(PXM69) − ΔG(TXV). Positive values indicate less favorable p
 Clone the repository:
 
 ```bash
-git clone https://github.com/virtualscreenlab/PXM_Ludi.git
-cd PXM_Ludi
+git clone https://github.com/virtualscreenlab/BRAF-PXM-Ludi.git
+cd BRAF-PXM-Ludi
 ```
 
 Consult the relevant directories and manuscript methods for inputs, parameters and analysis outputs. Reproduction requires access to the corresponding software, including PocketXMol, De Novo Evolution (Ludi), Raccoon, AutoDock-GPU, AMBER 22 and the statistical analysis software. Proprietary software and model dependencies may require separate installation or licensing. The Ludi wrapper seed does not guarantee identical internal fragment poses.
